@@ -112,4 +112,5 @@ $('profileForm').onsubmit=e=>{e.preventDefault();profile={name:$('profileName').
 function init(){ $('today').textContent=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});$('profileName').value=profile.name;$('profileLevel').value=profile.level;$('profileClass').value=profile.kelas||'';renderCourses();renderDash()}
 init();
 </script>
+<script src="upgrade.js"></script>
 </body></html>
